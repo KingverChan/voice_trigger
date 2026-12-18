@@ -1,0 +1,16 @@
+[project]
+name = "liferecord"
+version = "0.1.0"
+description = "Personal life-record agent: collect, transcribe, and summarize daily life."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["liferecord*", "server*", "clients*"]

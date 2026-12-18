@@ -1,0 +1,29 @@
+# Copy to config.toml and fill in. config.toml is gitignored.
+
+[paths]
+data_dir = "LifeRecordData"   # relative to project root, or absolute
+
+[collectors]
+audio = true
+clipboard = true
+browser_history = true
+active_window = true
+
+[asr]
+provider = "cloud"            # cloud | faster_whisper | sensevoice
+api_key = ""
+language = "zh"
+
+[llm]
+provider = ""
+api_key = ""
+model = ""
+
+[schedule]
+daily_note_time = "23:30"
+daily_report_time = "23:45"
+monthly_summary_day = 1
+
+[server]
+host = "0.0.0.0"
+port = 8765

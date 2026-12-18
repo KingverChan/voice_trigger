@@ -1,0 +1,25 @@
+# Personal data and secrets: never commit
+LifeRecordData/
+config.toml
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Media / models
+*.wav
+*.opus
+*.mp3
+models/
+
+# Editors / Obsidian
+.vscode/
+.idea/
+.obsidian/workspace*.json
