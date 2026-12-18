@@ -3,7 +3,13 @@ name = "liferecord"
 version = "0.1.0"
 description = "Personal life-record agent: collect, transcribe, and summarize daily life."
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "requests>=2.31",
+    "numpy>=1.24",
+    "onnxruntime>=1.16",
+    "soundfile>=0.12",
+    "sounddevice>=0.4",
+]
 
 [project.optional-dependencies]
 dev = ["pytest"]

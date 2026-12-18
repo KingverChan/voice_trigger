@@ -9,10 +9,17 @@ clipboard = true
 browser_history = true
 active_window = true
 
+[vad]
+threshold = 0.5               # speech probability to start a segment
+min_silence_ms = 800          # pause length that ends a segment
+min_speech_ms = 300           # drop blips shorter than this
+pad_ms = 300                  # audio kept before/after speech
+max_segment_s = 115           # hard cut; DeepSeek allows at most 120 s per request
+model_path = "models/silero_vad.onnx"   # downloaded on first run
+
 [asr]
-provider = "cloud"            # cloud | faster_whisper | sensevoice
+provider = "deepseek"           # deepseek | faster_whisper | sensevoice
 api_key = ""
-language = "zh"
 
 [llm]
 provider = ""
